@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore vaults/notes except a generic empty demo vault directory
+demo_vault/*
+!demo_vault/settings.json
+!demo_vault/Welcome.md
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
